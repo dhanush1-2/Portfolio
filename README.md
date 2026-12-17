@@ -102,10 +102,6 @@ I'm an Associate Solutions Engineer at **George P Johnson**, with an MS in Data 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=dhanush1-2&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dhanush1-2&theme=tokyonight&no-frame=true&column=7" />
-</p>
-
 ---
 
 <p align="center">
