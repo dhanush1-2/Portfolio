@@ -2,9 +2,9 @@
 
 const LINKS = [
   { label: 'GitHub', href: 'https://github.com/dhanush1-2' },
-  { label: 'LinkedIn', href: 'https://linkedin.com/in/dhanush-chandra-shekar' },
+  { label: 'LinkedIn', href: 'https://linkedin.com/in/dhanush-cs' },
   { label: 'Email', href: 'mailto:dcshekar8@gmail.com' },
-  { label: 'Resume', href: 'https://drive.google.com/file/d/1XgYZIyry2xn8eFdSpX1H0AGen-IWaZ-q/view?usp=sharing' },
+  { label: 'Resume', href: '/Dhanush_Chandra_Shekar_Resume.pdf' },
 ]
 
 export default function Footer() {
@@ -28,7 +28,7 @@ export default function Footer() {
           <div className="flex flex-col gap-2">
             <span className="font-mono text-[0.6rem] uppercase tracking-[0.25em] text-neutral-600">Built &amp; designed by</span>
             <span className="font-heading text-2xl font-light uppercase tracking-tight text-neutral-100">Dhanush Chandra Shekar</span>
-            <span className="text-sm font-extralight text-neutral-500">AI / ML Engineer · MS Data Science, Indiana University</span>
+            <span className="text-sm font-extralight text-neutral-500">AI &amp; Full-Stack Engineer · MS Data Science, Indiana University</span>
           </div>
 
           <nav className="flex flex-wrap items-center gap-2">
@@ -36,7 +36,7 @@ export default function Footer() {
               <a
                 key={link.label}
                 href={link.href}
-                target={link.href.startsWith('http') ? '_blank' : undefined}
+                target={link.href.startsWith('mailto:') ? undefined : '_blank'}
                 rel="noopener noreferrer"
                 className="group relative rounded-lg bg-black/60 px-3.5 py-2 text-[0.65rem] font-light uppercase tracking-[0.2em] text-neutral-400 transition-colors hover:text-white"
               >
@@ -58,7 +58,7 @@ export default function Footer() {
 
         <div className="flex flex-col justify-between gap-2 font-mono text-[0.6rem] uppercase tracking-[0.2em] text-neutral-600 sm:flex-row">
           <span>© {new Date().getFullYear()} Dhanush Chandra Shekar</span>
-          <span>Bloomington, IN · 39.1653° N, 86.5264° W</span>
+          <span>Milpitas, CA · 37.4323° N, 121.8996° W</span>
         </div>
       </div>
 

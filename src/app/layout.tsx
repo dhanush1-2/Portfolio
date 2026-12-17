@@ -22,13 +22,13 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'Dhanush Chandra Shekar · AI ML Engineer',
+  title: 'Dhanush Chandra Shekar · AI & Full-Stack Engineer',
   description:
-    'Data Scientist and Systems Engineer specializing in production grade intelligent infrastructure, distributed multi agent workflows, and structural knowledge graph integration.',
+    'AI and full-stack engineer building GenAI tools, RAG and multi-agent systems, full-stack platforms, and low-latency C++20 market data systems.',
   openGraph: {
-    title: 'Dhanush Chandra Shekar · AI ML Engineer',
+    title: 'Dhanush Chandra Shekar · AI & Full-Stack Engineer',
     description:
-      'Data Scientist and Systems Engineer specializing in production grade intelligent infrastructure, distributed multi agent workflows, and structural knowledge graph integration.',
+      'AI and full-stack engineer building GenAI tools, RAG and multi-agent systems, full-stack platforms, and low-latency C++20 market data systems.',
     url: 'https://dhanushc.live',
     siteName: 'Dhanush Chandra Shekar',
     type: 'website',

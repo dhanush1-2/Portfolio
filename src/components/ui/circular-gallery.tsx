@@ -71,7 +71,7 @@ function RingCard({
       href={item.href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={active ? `${item.title}, open on GitHub` : `Show ${item.title}`}
+      aria-label={active ? `${item.title}, open project` : `Show ${item.title}`}
       onClick={(e) => {
         if (!active) {
           e.preventDefault()

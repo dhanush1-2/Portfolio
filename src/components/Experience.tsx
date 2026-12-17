@@ -6,29 +6,55 @@ import SectionHeader from '@/components/SectionHeader'
 
 const ENTRIES = [
   {
-    period: '2024 to Present',
-    role: 'Faculty Assistant in Data Science',
-    org: 'Indiana University · Kelley School of Business',
-    location: 'Bloomington, IN',
-    description:
-      'Graduate students struggled to bridge statistical theory and production-grade code. Redesigned lab workflows around real datasets, authored reproducible Python exercises for 30+ students, and built rubrics that graded engineering practice alongside math.',
-    tags: ['Teaching', 'Data Science', 'Python', 'Statistics'],
+    period: 'Aug 2026 to Present',
+    role: 'Associate Solutions Engineer',
+    org: 'George P Johnson',
+    points: [
+      'Built GPJ Ops Hub, an internal platform tracking 90+ AI projects across 25 departments. It replaced Slack requests and spreadsheets, cutting a recurring task from 2 hours to 30 minutes.',
+      'Added a Gemini chat that answers only from hub data, cites its sources, and acts only after a click, within the user\'s own permissions. A weekly golden-set evaluation checks its answers.',
+      'Secured the platform with Google SSO and four-role access, plus a test that fails if any of its 157 routes skips the check.',
+      'Building a PDF proofing tool where Gemini and code rules check style and mark findings on the page.',
+    ],
+    tags: ['React', 'TypeScript', 'Express', 'Firestore', 'Gemini', 'GitHub Actions'],
   },
   {
-    period: '2024 to 2026',
+    period: 'Jun 2025 to Jun 2026',
+    role: 'Research Assistant',
+    org: 'Indiana University · Kelley School of Business',
+    location: 'Bloomington, IN',
+    points: [
+      'Built an authenticated screenshot analysis app with an OCR pipeline, used daily by 20+ active researchers.',
+      'Fine-tuned a transformer classifier with LoRA/PEFT, raising accuracy from a 45% baseline to 85% on labeled data.',
+      'Built Spark preprocessing pipelines, cut inference latency 40% with Redis caching, and cut release time to 15 minutes with Docker.',
+    ],
+    tags: ['PyTorch', 'Hugging Face', 'LoRA', 'Spark', 'Redis', 'Docker'],
+  },
+  {
+    period: 'May 2026',
     role: 'MS in Data Science',
     org: 'Indiana University Bloomington',
     location: 'Bloomington, IN',
-    description:
-      'Coursework alone doesn\'t produce production-ready engineers. Pushed every project toward real deployments — building graph databases, vector search pipelines, and MLOps systems that went beyond academic exercises into working open-source software.',
-    tags: ['ML', 'NLP', 'Neo4j', 'MLOps', 'PyTorch'],
+    points: ['GPA 3.71 / 4.00'],
+  },
+  {
+    period: 'May 2024',
+    role: 'BE in Computer Science',
+    org: 'Bangalore Institute of Technology',
+    location: 'Bengaluru, India',
+    points: ['CGPA 8.51 / 10.00'],
+  },
+  {
+    period: '2024',
+    role: 'AWS Certified AI Practitioner',
+    org: 'Amazon Web Services',
+    location: 'Certification',
   },
 ]
 
 export default function Experience() {
   return (
     <div>
-      <SectionHeader index="03" label="background" title="Experience" />
+      <SectionHeader index="03" label="background" title="Experience & Education" />
 
       <ol className="relative flex flex-col gap-6 pl-8 md:pl-12">
         {/* Dotted rail, same dash rhythm as the flow paths */}
@@ -67,14 +93,22 @@ export default function Experience() {
                     <h3 className="font-heading text-xl font-normal text-white md:text-2xl">{entry.role}</h3>
                     <p className="mt-1 text-sm font-light text-neutral-500">{entry.org}</p>
                   </div>
-                  <p className="max-w-3xl text-sm font-extralight leading-relaxed text-neutral-400">{entry.description}</p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {entry.tags.map((tag) => (
-                      <span key={tag} className="rounded-md border border-white/[0.07] bg-white/[0.02] px-2 py-0.5 font-mono text-[0.6rem] uppercase tracking-[0.1em] text-neutral-500">
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
+                  {entry.points && (
+                    <ul className="flex max-w-3xl flex-col gap-2 text-sm font-extralight leading-relaxed text-neutral-400">
+                      {entry.points.map((point) => (
+                        <li key={point}>{point}</li>
+                      ))}
+                    </ul>
+                  )}
+                  {entry.tags && (
+                    <div className="flex flex-wrap gap-1.5">
+                      {entry.tags.map((tag) => (
+                        <span key={tag} className="rounded-md border border-white/[0.07] bg-white/[0.02] px-2 py-0.5 font-mono text-[0.6rem] uppercase tracking-[0.1em] text-neutral-500">
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  )}
                 </div>
               </div>
             </GlowCard>

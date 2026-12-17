@@ -7,18 +7,18 @@ import { Spotlight } from '@/components/ui/spotlight'
 import GatewayFlow from '@/components/ui/gateway-flow'
 import { cn } from '@/lib/utils'
 
-const ROLES = ['AI / ML Engineer', 'LLM Systems Builder', 'Data Scientist', 'MLOps Engineer']
+const ROLES = ['AI Engineer', 'Full-Stack Engineer', 'C++ Systems Engineer']
 
 const LINKS = [
   { label: 'GitHub', href: 'https://github.com/dhanush1-2' },
-  { label: 'LinkedIn', href: 'https://linkedin.com/in/dhanush-chandra-shekar' },
+  { label: 'LinkedIn', href: 'https://linkedin.com/in/dhanush-cs' },
   { label: 'Email', href: 'mailto:dcshekar8@gmail.com' },
 ]
 
 const STATS = [
-  { value: '9', label: 'open source systems' },
+  { value: '90+', label: 'AI projects tracked at GPJ' },
   { value: '12', label: 'agent LangGraph engine' },
-  { value: '98%', label: 'p95 latency cut' },
+  { value: '28.8ns', label: 'per matching engine op' },
 ]
 
 function useTypedRoles(words: string[]) {
@@ -102,7 +102,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
               <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
             </span>
-            Open to full time roles · 2026
+            Now at George P Johnson
           </motion.span>
 
           <div className="flex flex-col gap-4">
@@ -129,13 +129,13 @@ export default function Hero() {
           </div>
 
           <motion.p {...fadeUp(0.85)} className="max-w-md text-[0.95rem] font-extralight leading-relaxed text-neutral-400">
-            MS Data Science at Indiana University. I build end to end intelligent systems, from Transformers trained
-            from scratch in PyTorch to production MLOps pipelines and multi agent LLM architectures.
+            Associate Solutions Engineer with an MS in Data Science from Indiana University. I build GenAI tools,
+            full-stack platforms, and low-latency market data systems in C++20.
           </motion.p>
 
           <motion.div {...fadeUp(1)} className="flex flex-wrap items-center gap-3">
             <a
-              href="https://drive.google.com/file/d/1XgYZIyry2xn8eFdSpX1H0AGen-IWaZ-q/view?usp=sharing"
+              href="/Dhanush_Chandra_Shekar_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-lg bg-neutral-100 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.2em] text-black transition-colors hover:bg-white"
